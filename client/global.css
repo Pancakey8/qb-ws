@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Tiny5&display=swap');
+
+:root {
+  --bg-dark: #37353E;
+  --bg-bright: #44444E;
+  --text: #FFFFFF;
+  --accent-dark: #169976;
+  --accent-bright: #33A1E0;
+}
+
+* {
+  font-family: "Roboto", sans-serif;
+  color: var(--text);
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-dark);
+}

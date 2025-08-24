@@ -1,0 +1,30 @@
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  width: 30vw;
+  height: 40vh;
+}
+
+input {
+  height: 15%;
+  border: solid 2px var(--accent-dark);
+  border-radius: 10px;
+  font-size: 14pt;
+  text-align: center;
+}
+
+input:not([type="submit"]) {
+  background-color: var(--bg-bright);
+}
+
+input[type="submit"] {
+  background-color: var(--accent-bright);
+  color: var(--bg-dark);
+}
