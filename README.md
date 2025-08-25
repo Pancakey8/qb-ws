@@ -38,7 +38,7 @@ Server password: 123456
 
 ## Todo
 
-- [ ] Split the project into files.
+- [X] Split the project into files.
 - [ ] Ensure HTTP headers are parsed more securely.
 - [ ] Reduce code duplication on HTTP responses.
 - [ ] Ensure cookies & form parameters are parsed more securely and uniformly.
